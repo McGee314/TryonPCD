@@ -1,0 +1,16 @@
+{
+  "img_size": [
+    128,
+    128
+  ],
+  "orientations": 9,
+  "pixels_per_cell": [
+    8,
+    8
+  ],
+  "cells_per_block": [
+    2,
+    2
+  ],
+  "feature_dim": 8100
+}
